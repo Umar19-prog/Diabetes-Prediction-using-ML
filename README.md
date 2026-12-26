@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🩺 Diabetes Prediction System Using Machine Learning
 
 A full-stack machine learning application built with Python, Scikit-learn, FastAPI, and React to predict the diabetes target class from health-related input measurements.
@@ -194,3 +195,6 @@ A license has not yet been specified. Add an appropriate license before redistri
 ---
 
 **Built with Python, Scikit-learn, FastAPI, and React.**
+=======
+# Diabetes-Prediction-using-ML
+>>>>>>> 97e72a10ddf9fdda21772012f286be98092cb1b9
